@@ -1,5 +1,3 @@
-# There are five changes affecting implementation of the Code of Practice
-
 ##  1. Item becoming the unit of reporting
 Improved OA reporting is one of the major objectives of R5.1, which requires reporting at the level of the item. For books this would typically mean reporting at the chapter level, which conflicts with the current rules stating that a full book download must be reported as 1 Total_Item_Request. We therefore propose to make the content item (chapter, article, etc.) the reporting unit. This will mean that where publishers make their books available as individual chapters, while also offering a full book download, the full book download would now be reported as 1 Total_Item_Request per chapter.
 
